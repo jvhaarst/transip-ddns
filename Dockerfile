@@ -1,4 +1,4 @@
-FROM php:8.6-cli-alpine@sha256:19c9ad299d11db9b15a2198c1e5aa8345b1907f0ac48731f50cf024d2b64221e
+FROM php:8.6-cli-alpine@sha256:dd11cba860b5f3d6f11ed508641eec8d1d02ad073a0d6f41ad5b7ae3c66c001a
 
 LABEL maintainer="TransIP DDNS" \
       description="Dynamic DNS updater for TransIP using tipctl"
