@@ -7,7 +7,7 @@
 # it holds the image. Renovate's helm-values manager raises it per release.
 image:
   repository: ghcr.io/jvhaarst/transip-ddns
-  tag: "1.0.12@sha256:d8840121a4af20f18d8304f60c4614d18963f6c576c45df729a8a97aee50a32c"
+  tag: "1.0.13@sha256:8d65f4cb1c59de0f885567899e4a68f33680bf7b955a44f39b870f527bc69560"
   pullPolicy: IfNotPresent
 
 # Image pull secrets (if using private registry)
